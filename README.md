@@ -14,3 +14,4 @@ I work in IT onboarding/offboarding and I'm pivoting into IAM Engineering. This 
 | 3 | Stale Account Detector | elif chains, // and % | Account lifecycle, inactivity policy |
 | 3 | Onboarding Username Generator | flags, nested if, string indexing | Joiner provisioning, naming conventions|
 | 4 | Passphrase Generator | random.choice(), random.randint(), lists, f-strings | Temporary credentials for new hires, password entropy |
+| 5 | Bulk Username Builder | for loops, .lower(), .replace(), list comprehensions | Joiner processing, username standards |
